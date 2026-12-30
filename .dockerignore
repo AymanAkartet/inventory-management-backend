@@ -1,0 +1,17 @@
+.git
+.gitignore
+.gitattributes
+.env
+.env.*
+!.env.example
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+*.bak
+*.before-*
+requests.http
+application-dev.properties
+node_modules/
+dist/
